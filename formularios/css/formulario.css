@@ -56,6 +56,7 @@ body {
     align-items: center;
     justify-content: center;
     overflow: hidden;
+    flex-flow: column;
 }
 
 /* marca de agua */
@@ -107,11 +108,70 @@ body {
     text-shadow: 0 0 8px rgba(0,255,65,0.5);
 }
 
+.hero-image-banner {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(0, 255, 65, 0.25);
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.15);
+    border-radius: 12px;
+}
+
+/* imagen base */
+.hero-image-banner img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.9) contrast(1.1);
+    transition: transform 0.4s ease, opacity 0.4s ease, filter 0.4s ease;
+}
+
+/*CROSSFADE LATERAL (izq + der) */
+.hero-image-banner::before,
+.hero-image-banner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 120px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.hero-image-banner::before {
+    left: 0;
+    background: linear-gradient(to right, #0A0F0A, transparent);
+}
+
+.hero-image-banner::after {
+    right: 0;
+    background: linear-gradient(to left, #0A0F0A, transparent);
+}
+
+
+/* responsive mejor */
+@media (min-width: 1400px) {
+    .hero-image-banner img {
+        height: 320px;
+    }
+}
+
 /* contenido central */
 .hero-content {
     position: relative;
     text-align: center;
     z-index: 2;
+}
+
+.hero-text{
+    margin-top: 15px;
+    color: #00C853;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-shadow: 0 0 1px #00C853;
 }
 
 /* card texto */
@@ -136,23 +196,41 @@ body {
 /* botón pro */
 .hero-btn {
     margin-top: 30px;
-    padding: 16px 28px;
-    font-size: 14px;
+    padding: 20px 32px;
+    font-size: 18px;
     font-weight: 700;
     letter-spacing: 1px;
     background: transparent;
     border: 1px solid #00FF41;
-    color: #00FF41;
+    color: #ffffff;
     cursor: pointer;
     border-radius: 8px;
     transition: all 0.3s ease;
+    animation: glowPulse 2.5s infinite;
 }
 
 .hero-btn:hover {
     background: #00FF41;
-    color: #0A0F0A;
+    color: #000000;
     box-shadow: 0 0 20px rgba(0,255,65,0.5);
 }
+
+/* animación */
+@keyframes glowPulse {
+    0% {
+        opacity: 1;
+        box-shadow: 0 0 5px rgba(0,255,65,0.2);
+    }
+    50% {
+        opacity: 0.85;
+        box-shadow: 0 0 25px rgba(0,255,65,0.6);
+    }
+    100% {
+        opacity: 1;
+        box-shadow: 0 0 5px rgba(0,255,65,0.2);
+    }
+}
+
 
 /**************************************/
 .contenedor-contenedor {
