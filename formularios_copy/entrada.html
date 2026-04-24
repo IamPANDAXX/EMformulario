@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formularioEM</title>
+    <link rel="stylesheet" href="css/formulario.css">
+</head>
+<body>
+    <div id="loader" class="loader hidden">
+        <div class="loader-box">
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <!--banner de entrada-->
+    <div class="hero-banner">
+
+    <!--VIDEO DE FONDO-->
+    <video autoplay muted loop playsinline class="video-fondo">
+        <source src="../videos/edge_metrics_animated-normal.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <!--logo-->
+    <div class="hero-header">
+        <span class="logo">Edge Metrics</span>
+    </div>
+
+    <!--contenido-->
+    <div class="hero-image-banner">
+        <img src="../imgs/encuesta_electoral.png" alt="Pulso Político 2026">
+    </div>
+    <div class="hero-content">
+        <div class="hero-card">
+            <p>
+                “Bienvenido al estudio de opinión <strong>Pulso Político 2026</strong>.<br>
+                Tu voz es el dato que define el rumbo.”<br>
+            </p>
+        </div>
+
+        <button class="hero-btn" onclick="iniciarFormulario()">
+            [ CLIC PARA INICIAR ]
+        </button>
+    </div>
+</div>
+<script src="js/entrada.js"></script>
+</body>
+</html>
