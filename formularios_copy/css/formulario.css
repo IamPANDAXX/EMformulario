@@ -397,6 +397,7 @@ table .contenedor-general {
 
 /********** INPUTS **********/
 textarea,
+input,
 input[type="file"],
 select {
     width: 90%;
@@ -409,6 +410,7 @@ select {
 }
 
 textarea:focus,
+input,
 input[type="file"]:focus,
 select:focus {
     border-color: #00FF41;

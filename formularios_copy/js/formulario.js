@@ -78,7 +78,13 @@ function validarPasoActual() {
         const select = contenedor.querySelector('select');
         const file = contenedor.querySelector('input[type="file"]');
 
-        if ([...inputs].some(i => i.checked)) valido = true;
+        inputs.forEach(i => {
+        if (i.type === 'checkbox' || i.type === 'radio') {
+            if (i.checked) valido = true;
+            } else {
+                if (i.value.trim() !== '') valido = true;
+            }
+        });
         if (textarea && textarea.value.trim() !== '') valido = true;
         if (select && select.value !== '') valido = true;
         if (file && file.files.length > 0) valido = true;
