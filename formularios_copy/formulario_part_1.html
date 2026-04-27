@@ -23,23 +23,21 @@
     
 
     <div class="contenedor-contenedor">
-
-   
     <h2>Si fueran los candidatos al gobierno de Michoacán ¿por quién votaria?</h2>
      <h4>Escenario 0:</h4>
     <div class="contenedor-general">  
         <div class="votacion">
-            <input class="votar" type="radio" onclick="radiosOnlyOne(this)">
+            <input class="votar" type="radio" onchange="handleInputSelection(this)">
             <img src="../imgs/usuario-lgo.png" alt="">
             <p>Eric Iturbide</p>
         </div>
         <div class="votacion">
-            <input class="votar" type="radio" onclick="radiosOnlyOne(this)">
+            <input class="votar" type="radio" onchange="handleInputSelection(this)">
             <img src="../imgs/usuario-lgo.png" alt="">
             <p>Alex Trinidad</p>
         </div>
         <div class="votacion">
-            <input class="votar" type="radio" onclick="radiosOnlyOne(this)">
+            <input class="votar" type="radio" onchange="handleInputSelection(this)">
             <img src="../imgs/usuario-lgo.png" alt="">
             <p>Angel Lemus</p>
         </div>
@@ -172,6 +170,54 @@
                 
             </tbody>
         </table>
+
+
+
+
+
+        <h2>¿Qué opinión tiene sobre los siguientes candidatos?</h2>
+    <table>
+        <thead>
+            <tr>
+            <th>Candidato</th>
+            <th>Buena</th>
+            <th>Regular</th>
+            <th>Mala</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="contenedor-general">
+                <td>Fabiola Alanís</td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+            </tr>
+            <tr class="contenedor-general opcional">
+                <td>Alfonso Martínez</td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+            </tr>
+            <tr class="contenedor-general">
+                <td>Raúl Morón</td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+            </tr>
+            <tr class="contenedor-general">
+                <td>Carlos Torres Piña</td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+            </tr>
+            <tr class="contenedor-general">
+                <td>Guillermo Valencia</td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+                <td><input class="votar" type="checkbox" onclick="checkOnlyOne(this)"></td>
+            </tr>
+        </tbody>
+    </table>
 
 
 

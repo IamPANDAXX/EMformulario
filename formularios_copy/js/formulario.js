@@ -2,7 +2,7 @@
 const pasos = [
     "formulario_part_1.html",
     "formulario_part_2.html",
-    "formulario_part_3.html" // puedes agregar más sin tocar nada más
+    "formulario_part_3.html" //si van agregar mas html con mas preguntas agreguen aqui el html en orden para que lo encuentre amiguito!
 ];
 
 /////////////////////////////////////////////////////////
@@ -175,6 +175,8 @@ function validarTodo() {
     // aquí puedes hacer validación global si quieres
 
     showToast();
+
+    localStorage.removeItem('formData');
 }
 
 //////////////////////////////////////////////////////////

@@ -78,7 +78,7 @@ body {
 /********** HERO BANNER **********/
 .hero-banner {
     position: relative;
-    height: 100vh;
+    min-height: 100vh;
     background: #0A0F0A;
     display: flex;
     align-items: center;
@@ -138,7 +138,7 @@ body {
 
 .hero-image-banner {
     width: 100%;
-    max-width: 600px;
+    max-width: 900px;
     margin: 0 auto 20px auto;
     position: relative;
     overflow: hidden;
@@ -150,7 +150,7 @@ body {
 /* imagen base */
 .hero-image-banner img {
     width: 100%;
-    height: 260px;
+    height: auto;
     object-fit: cover;
     display: block;
     filter: brightness(0.9) contrast(1.1);
@@ -183,7 +183,7 @@ body {
 /* responsive mejor */
 @media (min-width: 1400px) {
     .hero-image-banner img {
-        height: 320px;
+        height: auto;
     }
 }
 
@@ -234,28 +234,38 @@ body {
     cursor: pointer;
     border-radius: 8px;
     transition: all 0.3s ease;
-    animation: glowPulse 2.5s infinite;
+    animation: neonPulse 2.5s infinite;
 }
 
 .hero-btn:hover {
+    animation: none;
     background: #00FF41;
     color: #000000;
     box-shadow: 0 0 20px rgba(0,255,65,0.5);
 }
 
 /* animación */
-@keyframes glowPulse {
+@keyframes neonPulse {
     0% {
-        opacity: 1;
+        background: rgba(0, 255, 65, 0.05);
+        color: #00FF41;
+        border-color: #00FF41;
         box-shadow: 0 0 5px rgba(0,255,65,0.2);
+        text-shadow: 0 0 5px rgba(0,255,65,0.3);
     }
     50% {
-        opacity: 0.85;
-        box-shadow: 0 0 25px rgba(0,255,65,0.6);
+        background: rgba(0, 255, 65, 0.15);
+        color: #b3ffcc;
+        border-color: #66ff99;
+        box-shadow: 0 0 20px rgba(0,255,65,0.6);
+        text-shadow: 0 0 10px rgba(0,255,65,0.8);
     }
     100% {
-        opacity: 1;
+        background: rgba(0, 255, 65, 0.05);
+        color: #00FF41;
+        border-color: #00FF41;
         box-shadow: 0 0 5px rgba(0,255,65,0.2);
+        text-shadow: 0 0 5px rgba(0,255,65,0.3);
     }
 }
 
@@ -332,6 +342,10 @@ tr:nth-child(even) {
 
 tr:hover {
     background-color: #162416;
+}
+
+table .contenedor-general {
+    display: table-row; 
 }
 
 /********** CONTENEDORES **********/

@@ -98,6 +98,7 @@ body {
     position: absolute;
     top: 20px;
     right: 30px;
+    z-index: 2;
 }
 
 .logo {
@@ -110,19 +111,20 @@ body {
 
 .hero-image-banner {
     width: 100%;
-    max-width: 600px;
-    margin: 0 auto 20px auto;
+    max-width: 900px;
+    margin: 0 0 40px;
     position: relative;
     overflow: hidden;
     border: 1px solid rgba(0, 255, 65, 0.25);
     box-shadow: 0 0 20px rgba(0, 255, 65, 0.15);
-    border-radius: 12px;
+    border-radius: 0 0 12px 12px;
+
 }
 
 /* imagen base */
 .hero-image-banner img {
     width: 100%;
-    height: 260px;
+    height: auto;
     object-fit: cover;
     display: block;
     filter: brightness(0.9) contrast(1.1);
@@ -155,7 +157,7 @@ body {
 /* responsive mejor */
 @media (min-width: 1400px) {
     .hero-image-banner img {
-        height: 320px;
+        height: auto;
     }
 }
 
@@ -206,31 +208,40 @@ body {
     cursor: pointer;
     border-radius: 8px;
     transition: all 0.3s ease;
-    animation: glowPulse 2.5s infinite;
+    animation: neonPulse 2.5s infinite;
 }
 
 .hero-btn:hover {
+    animation: none;
     background: #00FF41;
     color: #000000;
     box-shadow: 0 0 20px rgba(0,255,65,0.5);
 }
 
 /* animación */
-@keyframes glowPulse {
+@keyframes neonPulse {
     0% {
-        opacity: 1;
+        background: rgba(0, 255, 65, 0.05);
+        color: #00FF41;
+        border-color: #00FF41;
         box-shadow: 0 0 5px rgba(0,255,65,0.2);
+        text-shadow: 0 0 5px rgba(0,255,65,0.3);
     }
     50% {
-        opacity: 0.85;
-        box-shadow: 0 0 25px rgba(0,255,65,0.6);
+        background: rgba(0, 255, 65, 0.15);
+        color: #b3ffcc;
+        border-color: #66ff99;
+        box-shadow: 0 0 20px rgba(0,255,65,0.6);
+        text-shadow: 0 0 10px rgba(0,255,65,0.8);
     }
     100% {
-        opacity: 1;
+        background: rgba(0, 255, 65, 0.05);
+        color: #00FF41;
+        border-color: #00FF41;
         box-shadow: 0 0 5px rgba(0,255,65,0.2);
+        text-shadow: 0 0 5px rgba(0,255,65,0.3);
     }
 }
-
 
 /**************************************/
 .contenedor-contenedor {
