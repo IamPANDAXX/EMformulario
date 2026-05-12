@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edge Metrics · Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+<body>
+ 
+<div class="scan-line"></div>
+ 
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-logo">
+    <div class="logo-box">EM</div>
+    <div>
+      <div class="logo-text">EDGE METRICS</div>
+      <div class="logo-sub">Estudios con alta tecnología y precisión</div>
+    </div>
+  </div>
+  <div class="topbar-center">
+    <div class="titulo">RESULTADO DE LA CONSULTA · ANÁLISIS POR REGIÓN</div>
+    <div id="fecha-top">Cargando...</div>
+  </div>
+  <div class="topbar-right">
+    <div class="status-dot">
+      <div class="dot"></div>
+      SISTEMA ACTIVO
+    </div>
+    <div class="clock" id="reloj">00:00:00</div>
+  </div>
+</div>
+ 
+<!-- DASHBOARD -->
+<div class="dashboard">
+ 
+  <!-- ===== COLUMNA IZQUIERDA: CANDIDATOS ===== -->
+  <div class="panel col-candidatos">
+    <div class="panel-header">
+      <div class="panel-title">Candidatos</div>
+      <div class="panel-badge">N=10</div>
+    </div>
+    <div class="candidatos-lista" id="lista-candidatos">
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 01</div>
+          <div class="candidato-meta">Edad: 42 · Lima</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">78%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="78"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 02</div>
+          <div class="candidato-meta">Edad: 37 · Norte</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">65%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="65"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 03</div>
+          <div class="candidato-meta">Edad: 45 · Centro</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">71%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="71"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 04</div>
+          <div class="candidato-meta">Edad: 51 · Sur</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">70%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="70"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 05</div>
+          <div class="candidato-meta">Edad: 50 · Oriente</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">55%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="55"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 06</div>
+          <div class="candidato-meta">Edad: 41 · Amazonia</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">48%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="48"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 07</div>
+          <div class="candidato-meta">Edad: 38 · Lima</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">72%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="72"></div></div>
+        </div>
+      </div>
+ 
+      <div class="candidato-card">
+        <div class="candidato-foto">👤</div>
+        <div class="candidato-info">
+          <div class="candidato-nombre">Candidato 08</div>
+          <div class="candidato-meta">Edad: 39 · Norte</div>
+        </div>
+        <div class="candidato-afinidad">
+          <div class="afinidad-num">65%</div>
+          <div class="afinidad-bar-wrap"><div class="afinidad-bar" data-val="65"></div></div>
+        </div>
+      </div>
+ 
+    </div>
+  </div>
+ 
+  <!-- ===== COLUMNA CENTRO ===== -->
+  <div class="col-centro">
+ 
+    <!-- STATS -->
+    <div class="stats-row">
+      <div class="stat-card">
+        
+        <div class="stat-label">Total Encuestas</div>
+        <div class="stat-valor" id="stat-total">0</div>
+        <div class="stat-sub">Respuestas recibidas</div>
+      </div>
+      <div class="stat-card">
+        
+        <div class="stat-label">Regiones</div>
+        <div class="stat-valor amarillo" id="stat-regiones">0</div>
+        <div class="stat-sub">Con datos activos</div>
+      </div>
+    
+    </div>
+ 
+
+    <!-- BARRAS -->
+    <div class="panel barras-panel">
+      <div class="panel-header">
+        <div class="panel-title">Índice de Oportunidad por Región</div>
+        <div class="panel-badge">LIVE</div>
+      </div>
+      <div class="barras-container" id="barras-container">
+        <div class="barra-region">
+          <div class="barra-region-fill alto" data-val="78.2" data-h="90" style="height:0px"></div>
+          <div class="barra-region-label">Lima</div>
+        </div>
+        <div class="barra-region">
+          <div class="barra-region-fill alto" data-val="65.4" data-h="75" style="height:0px"></div>
+          <div class="barra-region-label">Norte</div>
+        </div>
+        <div class="barra-region">
+          <div class="barra-region-fill alto" data-val="71.1" data-h="82" style="height:0px"></div>
+          <div class="barra-region-label">Centro</div>
+        </div>
+        <div class="barra-region">
+          <div class="barra-region-fill medio" data-val="69.9" data-h="80" style="height:0px"></div>
+          <div class="barra-region-label">Sur</div>
+        </div>
+        <div class="barra-region">
+          <div class="barra-region-fill medio" data-val="55.3" data-h="64" style="height:0px"></div>
+          <div class="barra-region-label">Oriente</div>
+        </div>
+        <div class="barra-region">
+          <div class="barra-region-fill bajo" data-val="48.1" data-h="55" style="height:0px"></div>
+          <div class="barra-region-label">Amazonia</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DONUT -->
+    <div class="panel donut-panel">
+      <div class="panel-header">
+        <div class="panel-title">Distribución de Oportunidad</div>
+      </div>
+      <div class="donut-wrap">
+        <div style="position:relative; flex-shrink:0;">
+          <svg class="donut-svg" width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="35" fill="none" stroke="#1A4D2E" stroke-width="12"/>
+            <circle id="donut-alto" cx="50" cy="50" r="35" fill="none" stroke="#00FF41" stroke-width="12"
+              stroke-dasharray="0 220" stroke-dashoffset="55"
+              style="transition:stroke-dasharray 1.2s ease; filter:drop-shadow(0 0 4px #00FF41)"/>
+            <circle id="donut-medio" cx="50" cy="50" r="35" fill="none" stroke="#F1C40F" stroke-width="12"
+              stroke-dasharray="0 220" stroke-dashoffset="55"
+              style="transition:stroke-dasharray 1.4s ease 0.2s;"/>
+            <circle id="donut-bajo" cx="50" cy="50" r="35" fill="none" stroke="#E74C3C" stroke-width="12"
+              stroke-dasharray="0 220" stroke-dashoffset="55"
+              style="transition:stroke-dasharray 1.6s ease 0.4s;"/>
+          </svg>
+          <div class="donut-center-text">
+            <span class="donut-num" id="donut-num">67.3</span>
+            <span class="donut-label">ÍNDICE</span>
+          </div>
+        </div>
+        <div class="donut-leyenda">
+          <div class="donut-item">
+            <div class="donut-item-label">
+              <div class="donut-item-dot" style="background:#00FF41;box-shadow:0 0 6px #00FF41"></div>
+              ALTO
+            </div>
+            <div class="donut-item-val td-verde">33.3%</div>
+          </div>
+          <div class="donut-item">
+            <div class="donut-item-label">
+              <div class="donut-item-dot" style="background:#F1C40F"></div>
+              MEDIO
+            </div>
+            <div class="donut-item-val td-amarillo">33.3%</div>
+          </div>
+          <div class="donut-item">
+            <div class="donut-item-label">
+              <div class="donut-item-dot" style="background:#E74C3C"></div>
+              BAJO
+            </div>
+            <div class="donut-item-val td-rojo">33.3%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- STATS -->
+    <div class="stats-row">
+      
+      <div class="stat-card">
+        
+        <div class="stat-label">Índice General</div>
+        <div class="stat-valor" id="stat-indice">0.0</div>
+        <div class="stat-sub">Edge score promedio</div>
+      </div>
+      <div class="stat-card">
+        
+        <div class="stat-label">Precisión</div>
+        <div class="stat-valor rojo" id="stat-precision">0%</div>
+        <div class="stat-sub">Integridad de datos</div>
+      </div>
+    </div>
+ 
+  </div>
+ 
+  <!-- ===== COLUMNA DERECHA ===== -->
+  <div class="col-derecha">
+ 
+     <!-- MAPA -->
+    <div class="panel mapa-panel">
+      <div class="panel-header">
+        <div class="panel-title">Mapa Regional · Michoacán</div>
+        <div class="panel-badge">GOOGLE MAPS API</div>
+      </div>
+      <div class="mapa-container">
+        <!-- AQUÍ VA EL GOOGLE MAPS -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1144710.7108069174!2d-101.96642244876344!3d19.28673713537038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842a5f3e1eb35cb7%3A0x3bc7650cf34be0d4!2sMichoac%C3%A1n!5e0!3m2!1ses-419!2smx!4v1777498978541!5m2!1ses-419!2smx" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      </div>
+      
+    </div>
+ 
+ 
+  </div>
+ 
+</div>
+ 
+<!-- FOOTER -->
+<footer class="footer">
+  <span>EDGE METRICS</span> · DATOS · HECHOS · VERDAD
+</footer>
+
+</body>
+<script src="js/dashboard.js"></script>
+</html>
